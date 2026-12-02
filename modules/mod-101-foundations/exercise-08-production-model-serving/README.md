@@ -1,6 +1,6 @@
 # model-serve — Production-Grade FastAPI Model Serving — Solution
 
-Reference solution for [learning exercise-08-production-model-serving](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-101-foundations/exercises/exercise-08-production-model-serving/README.md).
+Reference solution for [learning exercise-08-production-model-serving](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-101-foundations/exercises/exercise-08-production-model-serving/README.md).
 
 Implements the 15 requirements: app factory, validated routes, graceful shutdown, structured logs, rate limit, request-id, body-size limit, Prometheus metrics, health/ready probes, admin reload, batch endpoint, Dockerfile (non-root, read-only fs).
 

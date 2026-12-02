@@ -1,6 +1,6 @@
 # ML-Aware VPC — Solution
 
-Reference solution for [learning exercise-05-cloud-networking-for-ml](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-102-cloud-computing/exercises/exercise-05-cloud-networking-for-ml/README.md).
+Reference solution for [learning exercise-05-cloud-networking-for-ml](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-102-cloud-computing/exercises/exercise-05-cloud-networking-for-ml/README.md).
 
 A Terraform module producing a 3-AZ VPC with public + private-app + private-data subnet tiers, per-AZ NAT, VPC Endpoints (S3, ECR, CloudWatch, SSM, Secrets Manager), per-tier security groups, and Flow Logs.
 

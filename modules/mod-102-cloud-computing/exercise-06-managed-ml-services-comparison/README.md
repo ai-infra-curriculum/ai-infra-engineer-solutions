@@ -1,6 +1,6 @@
 # Managed ML Services Comparison — Solution
 
-Reference solution for [learning exercise-06-managed-ml-services-comparison](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-102-cloud-computing/exercises/exercise-06-managed-ml-services-comparison/README.md).
+Reference solution for [learning exercise-06-managed-ml-services-comparison](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-102-cloud-computing/exercises/exercise-06-managed-ml-services-comparison/README.md).
 
 Deploys the same iris-api to SageMaker, Vertex AI, and Azure ML Online Endpoints. Provides a benchmark harness to measure cold-start, warm-latency, and throughput, plus an analysis report.
 

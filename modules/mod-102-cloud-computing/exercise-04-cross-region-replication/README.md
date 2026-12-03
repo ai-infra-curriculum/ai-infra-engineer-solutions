@@ -1,6 +1,6 @@
 # Cross-Region Artifact Replicator — Solution
 
-Reference solution for [learning exercise-04-cross-region-replication](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-102-cloud-computing/exercises/exercise-04-cross-region-replication/README.md).
+Reference solution for [learning exercise-04-cross-region-replication](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-102-cloud-computing/exercises/exercise-04-cross-region-replication/README.md).
 
 ## What this implements
 

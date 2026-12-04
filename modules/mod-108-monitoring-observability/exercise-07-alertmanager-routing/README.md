@@ -1,6 +1,6 @@
 # Alertmanager Routing — Solution
 
-Reference for [learning exercise-07](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-07-alertmanager-routing/README.md).
+Reference for [learning exercise-07](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-07-alertmanager-routing/README.md).
 
 ## Layout
 

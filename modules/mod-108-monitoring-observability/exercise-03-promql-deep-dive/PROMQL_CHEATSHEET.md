@@ -1,6 +1,6 @@
 # PromQL Cheatsheet — 25 worked queries
 
-Reference for [learning exercise-03](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-03-promql-deep-dive/README.md).
+Reference for [learning exercise-03](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-03-promql-deep-dive/README.md).
 
 Each query is annotated with what it tells you and when to reach for it.
 

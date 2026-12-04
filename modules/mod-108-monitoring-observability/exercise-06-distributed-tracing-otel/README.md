@@ -1,6 +1,6 @@
 # Distributed Tracing with OpenTelemetry — Solution
 
-Reference for [learning exercise-06](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-06-distributed-tracing-otel/README.md).
+Reference for [learning exercise-06](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-06-distributed-tracing-otel/README.md).
 
 Three-service Python stack instrumented with OTel, traces to Tempo, logs correlated by trace_id.
 

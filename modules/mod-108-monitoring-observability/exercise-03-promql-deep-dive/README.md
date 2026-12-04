@@ -1,6 +1,6 @@
 # PromQL Deep Dive — Solution
 
-Reference for [learning exercise-03](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-03-promql-deep-dive/README.md).
+Reference for [learning exercise-03](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-03-promql-deep-dive/README.md).
 
 - `PROMQL_CHEATSHEET.md` — all 25 worked queries with annotations.
 - `recording-rules.yml` — Prometheus recording rules referenced by queries 18-19.

@@ -1,6 +1,6 @@
 # GPU Memory Profiling — Solution
 
-Reference for [learning exercise-07-gpu-memory-profiling](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-107-gpu-computing/exercises/exercise-07-gpu-memory-profiling/README.md).
+Reference for [learning exercise-07-gpu-memory-profiling](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-107-gpu-computing/exercises/exercise-07-gpu-memory-profiling/README.md).
 
 Scripts demonstrating baseline OOM, gradient checkpointing, Adam8bit, and a measurement harness.
 

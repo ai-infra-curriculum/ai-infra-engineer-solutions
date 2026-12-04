@@ -1,6 +1,6 @@
 # Custom CUDA Kernel + PyTorch Extension — Solution
 
-Reference for [learning exercise-02-cuda-kernel](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-107-gpu-computing/exercises/exercise-02-cuda-kernel/README.md).
+Reference for [learning exercise-02-cuda-kernel](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-107-gpu-computing/exercises/exercise-02-cuda-kernel/README.md).
 
 A vector-add CUDA kernel wrapped as a PyTorch CUDA extension, benchmarked against `torch.add`.
 

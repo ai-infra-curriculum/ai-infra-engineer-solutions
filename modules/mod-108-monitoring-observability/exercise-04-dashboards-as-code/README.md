@@ -1,6 +1,6 @@
 # Grafana Dashboards as Code — Solution
 
-Reference for [learning exercise-04](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-04-dashboards-as-code/README.md).
+Reference for [learning exercise-04](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-04-dashboards-as-code/README.md).
 
 Python + grafanalib path. Three dashboards rendered to JSON + provisioned automatically.
 

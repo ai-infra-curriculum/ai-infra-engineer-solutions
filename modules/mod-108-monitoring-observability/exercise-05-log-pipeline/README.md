@@ -1,6 +1,6 @@
 # Structured Log Pipeline (Loki + Vector) — Solution
 
-Reference for [learning exercise-05](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-05-log-pipeline/README.md).
+Reference for [learning exercise-05](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-05-log-pipeline/README.md).
 
 End-to-end pipeline: Python → Vector → Loki → Grafana, with trace correlation + retention tiering + cardinality control.
 

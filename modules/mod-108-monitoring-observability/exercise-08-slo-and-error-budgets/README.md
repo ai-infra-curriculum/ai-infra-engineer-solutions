@@ -1,6 +1,6 @@
 # SLO + Error Budget Implementation — Solution
 
-Reference for [learning exercise-08](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/tree/main/lessons/mod-108-monitoring-observability/exercises/exercise-08-slo-and-error-budgets/README.md).
+Reference for [learning exercise-08](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning/blob/main/lessons/mod-108-monitoring-observability/exercises/exercise-08-slo-and-error-budgets/README.md).
 
 ## Layout
 
